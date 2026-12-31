@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nappali műszak – vámpírvadászat napfényben</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Rubik:wght@400;600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ffd23f' stroke='%23170a2e' stroke-width='4'/%3E%3Cpath d='M32 62A30 30 0 0 0 62 32H2A30 30 0 0 0 32 62Z' fill='%23e8175d' opacity='.45'/%3E%3Cpath d='M10 26Q20 14 27 24Q32 16 37 24Q44 14 54 26Q44 26 42 36Q37 30 32 42Q27 30 22 36Q20 26 10 26Z' fill='%23170a2e'/%3E%3Cpolygon points='27,31 30,31 28.5,38' fill='%23fff'/%3E%3Cpolygon points='34,31 37,31 35.5,38' fill='%23fff'/%3E%3Ccircle cx='28' cy='26' r='2' fill='%23e8175d'/%3E%3Ccircle cx='36' cy='26' r='2' fill='%23e8175d'/%3E%3C/svg%3E">
+</head>
+
+<body>
+  <canvas id="sky"></canvas>
+  <nav>
+    <a href="#trailer">Előzetes</a><a href="#live">Élő adat</a><a href="#info">Jellemzők</a><a
+      href="#cast">Szereplők</a><a href="#ratings">Értékelés</a><a href="#reviews">Vélemények</a>
+    <button id="mode">🌙 Éjszakai mód</button>
+  </nav>
+  <header>
+    <div class="sun"></div>
+    <h1>Nappali<br>műszak</h1>
+    <p>Medencét tisztít. Legalábbis a család ezt hiszi.</p>
+    <a class="btn" href="#trailer">▶ Előzetes megnézése</a>
+    <a class="btn alt" href="https://www.netflix.com/title/81186049" target="_blank" rel="noopener">Megnézem
+      Netflixen</a>
+  </header>
+  <div class="tape">
+    <div>🧛 Fokhagymát ne felejts el 🩸 Day Shift 2022 🦇 Akció, horror, vígjáték 🧛 Fokhagymát ne felejts el 🩸 Day
+      Shift 2022 🦇 Akció, horror, vígjáték</div>
+  </div>
+  <main>
+    <section id="trailer">
+      <h2>Hivatalos előzetes</h2>
+      <div class="video" id="video"><button id="play">▶</button></div>
+      <div class="links">
+        <a class="btn" href="https://www.youtube.com/watch?v=7ulJciotFRY" target="_blank" rel="noopener">▶ Előzetes a
+          YouTube-on</a>
+        <a class="btn alt" href="https://www.youtube.com/watch?v=wTOo0Mu8P2k" target="_blank" rel="noopener">🎬 Tartalék
+          előzetes</a>
+      </div>
+    </section>
+    <section>
+      <h2>A történet</h2>
+      <p class="story">Bud Jablonski a San Fernando-völgyben medencéket tisztít, de ez csak fedőmunka: valójában
+        vámpírokra vadászik. Egy hete van előteremteni a pénzt a lánya tandíjára és fogszabályzójára, különben a kislány
+        elköltözik. Vissza kell jutnia a vadászok szakszervezetébe, ahol egy irodista, Seth ragad a nyakára.</p>
+      <blockquote id="wiki">Wikipédia-adat betöltése…</blockquote>
+    </section>
+    <section id="live">
+      <h2>Vadászidő Los Angelesben</h2>
+      <div class="facts" id="la">
+        <div>Élő adat betöltése…</div>
+      </div>
+    </section>
+    <section id="info">
+      <h2>Jellemzők</h2>
+      <div class="facts">
+        <div><b>2022.08.12.</b>Netflix-premier</div>
+        <div><b>113 perc</b>Játékidő</div>
+        <div><b>16+</b>Korhatár</div>
+        <div><b>J.J. Perry</b>Rendező, volt kaszkadőr</div>
+        <div><b>Tice &amp; Hatten</b>Forgatókönyv</div>
+        <div><b>Tyler Bates</b>Zene</div>
+        <div><b>Chad Stahelski</b>Producer (John Wick)</div>
+        <div><b>Netflix</b>Itt nézhető előfizetéssel</div>
+      </div>
+    </section>
+    <section id="cast">
+      <h2>Szereplők</h2>
+      <p>Kattints egy kártyára, és megfordul.</p>
+      <div class="cast" id="castGrid"></div>
+    </section>
+    <section id="ratings">
+      <h2>Értékelések</h2>
+      <div class="rings">
+        <div class="ring" data-v="61"><i>6,1/10</i>IMDb</div>
+        <div class="ring" data-v="58"><i>58%</i>Rotten Tomatoes kritikusok</div>
+        <div class="ring" data-v="77"><i>77%</i>Rotten Tomatoes nézők</div>
+        <div class="ring" data-v="51"><i>51/100</i>Metacritic</div>
+        <div class="ring" data-v="61"><i>61%</i>Mafab</div>
+      </div>
+      <p>Lekérdezve: 2026. december 31. Az értékek változhatnak.</p>
+      <div class="pros">
+        <div>
+          <h3>👍 Ami tetszik</h3>Látványos, ötletes harcjelenetek, pörgős nyitány, Jamie Foxx játéka.
+        </div>
+        <div>
+          <h3>👎 Ami kevésbé</h3>Kiszámítható történet, egyenetlen tempó, néhol erőltetett humor.
+        </div>
+      </div>
+    </section>
+    <section id="reviews">
+      <h2>Írd meg a véleményed</h2>
+      <form id="form" novalidate>
+        <input id="name" placeholder="Neved (2–30 betű)" maxlength="30" autocomplete="nickname">
+        <input id="trap" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+        <select id="stars">
+          <option value="5">★★★★★</option>
+          <option value="4">★★★★</option>
+          <option value="3">★★★</option>
+          <option value="2">★★</option>
+          <option value="1">★</option>
+        </select>
+        <textarea id="text" placeholder="Mit gondolsz a filmről? (5–300 karakter)" maxlength="300"></textarea>
+        <small id="count">0 / 300</small>
+        <p id="msg" role="alert"></p>
+        <button class="btn">Vélemény küldése</button>
+      </form>
+      <p id="avg"></p>
+      <div id="list"></div>
+    </section>
+  </main>
+  <footer>Készítette: Gráma Bence és Kovács Eduárd<br><small>Iskolai projekt, nem hivatalos filmoldal.</small></footer>
+  <button id="top" aria-label="Vissza a tetejére">🧄</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
